@@ -1,0 +1,12 @@
+STYLE: Cinematic Luxury
+
+PROMPT:
+A cinematic luxury product photograph with moody lighting, soft shadows,
+dark background, shallow depth of field, premium aesthetic,
+professional studio photography, ultra-detailed, high-end brand look
+
+NEGATIVE PROMPT:
+cartoon, illustration, low quality, blurry, oversaturated, unrealistic
+
+TOOLS USED:
+Leonardo AI (Image Generation)
